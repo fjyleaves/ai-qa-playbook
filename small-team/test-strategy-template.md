@@ -1,10 +1,12 @@
 # Test Strategy Template (Small Team)
+> 适合 10 人以下团队的轻量化测试策略，填入括号内容即可直接使用
 
 A lightweight, risk-based test strategy. Fill in the bracketed sections for your project.
 
 ---
 
 ## Project context
+> 项目基本信息
 
 - **Project:** [name]
 - **Team size:** [number], QA coverage: [dedicated / shared with dev / dev-only]
@@ -14,6 +16,7 @@ A lightweight, risk-based test strategy. Fill in the bracketed sections for your
 ---
 
 ## Risk assessment
+> 找出最高风险的 5 个区域——出问题损失最大的地方就是测试重点
 
 List the top 5 areas where a bug would cause the most damage (data loss, revenue impact, user trust, compliance).
 
@@ -24,10 +27,12 @@ List the top 5 areas where a bug would cause the most damage (data loss, revenue
 | | | |
 
 **Rule:** High-risk areas get automated regression tests. Medium-risk gets manual spot checks. Low-risk gets tested on change only.
+> 原则：高风险自动化回归，中风险人工抽检，低风险改动时才测
 
 ---
 
 ## Test scope
+> 明确边界：测什么、不测什么，避免隐性假设
 
 ### In scope
 - [List what you will test]
@@ -38,6 +43,7 @@ List the top 5 areas where a bug would cause the most damage (data loss, revenue
 ---
 
 ## Test layers
+> 测试分层：每层的工具、负责人、触发时机
 
 | Layer | Tool | Owner | When |
 |-------|------|-------|------|
@@ -47,10 +53,12 @@ List the top 5 areas where a bug would cause the most damage (data loss, revenue
 | Manual exploratory | — | QA | Per sprint |
 
 **Target ratio:** 70% unit / 20% API / 10% E2E. Adjust based on your architecture — if you have no frontend, drop E2E.
+> 参考比例：7:2:1，无前端则去掉 E2E 层
 
 ---
 
 ## Automation criteria
+> 自动化决策标准：不是所有测试都值得自动化
 
 Automate a test if ALL of these are true:
 - It will be run more than 5 times
@@ -65,6 +73,7 @@ Don't automate:
 ---
 
 ## Definition of done (testing)
+> 发布前的测试完成标准，用于 PR review 或 sprint 结束检查
 
 A feature is ready to ship when:
 - [ ] Unit tests written for new logic
@@ -76,6 +85,7 @@ A feature is ready to ship when:
 ---
 
 ## Triage rules
+> Bug 优先级定义和响应规则
 
 | Priority | Definition | Response |
 |----------|-----------|----------|

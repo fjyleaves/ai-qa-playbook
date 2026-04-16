@@ -1,10 +1,12 @@
 # Prompt: Analyze Test Failure
+> 用途：诊断失败测试或模糊报错的根本原因，尤其适合 flaky test
 
 Use this when a test is failing and you want help diagnosing the root cause — especially useful for flaky tests or failures with unclear error messages.
 
 ---
 
 ## Context to provide
+> 提供的信息越完整，诊断越准确
 
 - The failing test code
 - The error message / stack trace
@@ -14,6 +16,7 @@ Use this when a test is failing and you want help diagnosing the root cause — 
 ---
 
 ## Prompt template
+> 复制以下 Prompt，填入 [] 占位符后发给 LLM
 
 ```
 You are a senior QA engineer helping diagnose a test failure.
@@ -40,12 +43,14 @@ Please:
 ---
 
 ## Expected output
+> 期望输出：明确区分「测试代码问题」和「应用 bug」，并给出具体修复建议
 
 A diagnosis with clear distinction between test code issues vs application bugs, plus a concrete fix suggestion.
 
 ---
 
 ## Tips
+> 针对特殊场景的补充说明
 
 - Always include the full stack trace, not just the last line
 - If the test passes locally but fails in CI, add: *"The test passes locally but fails in CI"* — this shifts the analysis toward environment differences
